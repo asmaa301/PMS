@@ -1,0 +1,7 @@
+C:\Users\USERWD\source\repos\Pharmacy Mangement System\Pharmacy Mangement System\bin\Debug\Pharmacy Mangement System.exe.config
+C:\Users\USERWD\source\repos\Pharmacy Mangement System\Pharmacy Mangement System\bin\Debug\Pharmacy Mangement System.exe
+C:\Users\USERWD\source\repos\Pharmacy Mangement System\Pharmacy Mangement System\bin\Debug\Pharmacy Mangement System.pdb
+C:\Users\USERWD\source\repos\Pharmacy Mangement System\Pharmacy Mangement System\obj\Debug\Pharmacy Mangement System.csprojAssemblyReference.cache
+C:\Users\USERWD\source\repos\Pharmacy Mangement System\Pharmacy Mangement System\obj\Debug\Pharmacy Mangement System.csproj.CoreCompileInputs.cache
+C:\Users\USERWD\source\repos\Pharmacy Mangement System\Pharmacy Mangement System\obj\Debug\Pharmacy Mangement System.exe
+C:\Users\USERWD\source\repos\Pharmacy Mangement System\Pharmacy Mangement System\obj\Debug\Pharmacy Mangement System.pdb
